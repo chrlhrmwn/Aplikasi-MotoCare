@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="navy_header">#0B1B3D</color>
+    <color name="navy_dark">#08122B</color>
+    <color name="navy_card">#122752</color>
+
+    <color name="accent_orange">#FF7A00</color>
+    <color name="accent_orange_hover">#E06B00</color>
+    <color name="accent_orange_light">#FFEDD5</color>
+
+    <color name="accent_green">#10B981</color>
+    <color name="accent_green_light">#D1FAE5</color>
+
+    <color name="accent_blue">#3B82F6</color>
+    <color name="accent_blue_light">#DBEAFE</color>
+
+    <color name="bg_main">#F3F6FC</color>
+    <color name="card_bg">#FFFFFF</color>
+
+    <color name="text_dark">#1E293B</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="danger">#EF4444</color>
+    <color name="danger_light">#FEE2E2</color>
+
+    <!-- Legacy compatibility mappings -->
+    <color name="primary">#0B1B3D</color>
+    <color name="primary_dark">#08122B</color>
+    <color name="primary_light">#DBEAFE</color>
+</resources>
